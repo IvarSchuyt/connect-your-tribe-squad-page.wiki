@@ -1,4 +1,4 @@
 # Ontwerpen
-![IMG-9804](https://user-images.githubusercontent.com/112855849/219014165-f5e38a2c-27c9-4f08-8afd-da227c85863d.jpg)
-![IMG-9805](https://user-images.githubusercontent.com/112855849/219014168-6f8850a1-4a6f-44d3-a0bd-41ea2cdb178f.jpg)
-![IMG-9806](https://user-images.githubusercontent.com/112855849/219014170-9c717f61-ba5d-4708-acf5-381139badfb1.jpg)
+![IMG-9804 (1)](https://user-images.githubusercontent.com/112855849/219014420-50962f6c-b0ed-4c29-a7d4-adaf77bc628b.jpg)
+![IMG-9805 (1)](https://user-images.githubusercontent.com/112855849/219014426-153b879c-c352-4f5f-b363-4c40ee048af3.jpg)
+![IMG-9806 (1)](https://user-images.githubusercontent.com/112855849/219014432-b29c571f-be4d-4b50-a2e0-adfd7956f782.jpg)
