@@ -19,6 +19,11 @@ Tijdens het bouwen begon ik met het maken van het geraamte van de pagina. Ik wer
 ## Profile card
 Ik heb erg weinig aandacht aan de styling van deze pagina gegeven, omdat ik de afgelopen weken het maken van mijn profile card de prioriteit gaf.
 
+## Winnende squadpage
+Na het stemmen op welke squadpage van ons groepje het beste was, schoten we issues in en gingen we aan de slag.
+![image](https://user-images.githubusercontent.com/112855849/220897596-3d7702fe-ad48-49a4-9727-951537ed58a9.png)
+
+
 # Integreren
 Ik heb de squadpage online gezet met cyclic.sh
 # Testen
