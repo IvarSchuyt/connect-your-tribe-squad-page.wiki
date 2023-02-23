@@ -22,4 +22,5 @@ Ik heb erg weinig aandacht aan de styling van deze pagina gegeven, omdat ik de a
 # Integreren
 Ik heb de squadpage online gezet met cyclic.sh
 # Testen
+Tijdens het testen realiseerde ik dat een site met plaatjes heel saai was, dus had ik de avatars en namen klikbaar gemaakt met een link die de gebruiker doorstuurt naar de website van de betreffende student.
 
