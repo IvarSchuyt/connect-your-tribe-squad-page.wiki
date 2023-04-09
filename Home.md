@@ -1,6 +1,8 @@
 # Analyseren
-![IMG-9804 (1)](https://user-images.githubusercontent.com/112855849/219014420-50962f6c-b0ed-4c29-a7d4-adaf77bc628b.jpg)
 We begonnen de taak door met de groep dingen te verzinnen die je exact of ambigue kan organiseren. Vervolgens kozen we allemaal een eigen onderwerp uit; ik koos voor vooropleiding.
+![IMG-9804 (1)](https://user-images.githubusercontent.com/112855849/219014420-50962f6c-b0ed-4c29-a7d4-adaf77bc628b.jpg)
+![image](https://user-images.githubusercontent.com/112855849/230795486-aed18d95-042e-4169-8a87-2dd8011c4062.png)
+
 # Ontwerpen
 ![IMG-9805 (1)](https://user-images.githubusercontent.com/112855849/219014426-153b879c-c352-4f5f-b363-4c40ee048af3.jpg)
 ![IMG-9806 (1)](https://user-images.githubusercontent.com/112855849/219014432-b29c571f-be4d-4b50-a2e0-adfd7956f782.jpg)
@@ -21,6 +23,7 @@ Ik heb erg weinig aandacht aan de styling van deze pagina gegeven, omdat ik de a
 
 ## Winnende squadpage
 Na het stemmen op welke squadpage van ons groepje het beste was, schoten we issues in en gingen we aan de slag.
+
 ![image](https://user-images.githubusercontent.com/112855849/220897596-3d7702fe-ad48-49a4-9727-951537ed58a9.png)
 
 
